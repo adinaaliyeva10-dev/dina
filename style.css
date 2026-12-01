@@ -1,0 +1,25 @@
+.A {
+    text-align: center;
+}
+
+.B{
+    background-color:slateblue;
+}
+
+.C{
+    align-items: center;
+    height: 300px;
+    width: 300px;
+}
+
+.D{
+    align-items: end;
+    height: 300px;
+    width: 300px;
+}
+
+.W{
+    align-items: end;
+    width: 300px;
+    height: 300px;
+}
